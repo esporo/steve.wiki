@@ -1,4 +1,4 @@
-Blogrolls are linked lists shown in your site's sidebar.Like menus, you can set up as any blogrolls as you want using the `_data/blogroll.yml` data file.
+Blogrolls are linked lists shown in your site's sidebar. Like menus, you can set up as many blogrolls as you want using the `_data/blogroll.yml` data file.
 
 ```yaml
 - title: Blogroll # The blogroll title shown in the sidebar
